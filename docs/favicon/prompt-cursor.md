@@ -7,8 +7,8 @@ Quero que a webapp use o mesmo favicon do site da GetEasier. Os ficheiros já es
 - `icon-192.png` e `icon-512.png` (para o manifest)
 
 Como é o ícone, para referência:
-- É só o símbolo "G" da GetEasier, sem o texto, num quadrado de fundo transparente, sem margem.
-- O símbolo foi esticado na vertical 1,25× para encher melhor o quadrado (não está deformado por engano).
+- É só o símbolo "G" da GetEasier, sem o texto, num quadrado de fundo transparente, a ocupar a largura toda.
+- O símbolo mantém as proporções do logótipo oficial (117,83 × 81,76) — **nunca esticar**; no quadrado fica centrado na vertical, com espaço em cima e em baixo.
 - Cores: gradiente de #18DDBA (ciano) para #1B54B8 (azul); o braço pequeno de cima é branco (#FFFFFF).
 - O ícone da Apple e os de 192/512 têm fundo azul-escuro #06083C (quadrado, sem cantos arredondados: o sistema arredonda) com o símbolo a ocupar ~72% da largura, para o braço branco se ver.
 
